@@ -1,4 +1,4 @@
-# StaySync 🏨
+# StaySync 
 
 A hotel management platform with restaurant ordering, AI-powered inventory analysis, and third-party partner API integration (Zomato/Swiggy compatible).
 
